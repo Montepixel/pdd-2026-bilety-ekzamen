@@ -55,6 +55,5 @@ Android 7 и новее.
 
 ## Разработчик
 
-MontePixel Studio. Почта для связи: oddmotion.lab@gmail.com
 
 Приложение в RuStore: https://www.rustore.ru/catalog/app/com.montepixel.pddruapp
